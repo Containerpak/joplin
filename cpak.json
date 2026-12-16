@@ -4,7 +4,7 @@
   "name": "Joplin",
   "description": "Write notes and synchronize them across your devices.",
   "version": "3.7.18",
-  "image": "ghcr.io/containerpak/joplin@sha256:b534b57ab213debce2bbe9fbbf8f164c83800bb7fc14a4145078bd03f92a1d2c",
+  "image": "ghcr.io/containerpak/joplin@sha256:c0a96918bcb1a7be545a891c90ba41a3595faa4de2d46fc54929e1c39b880cd6",
   "binaries": [
     "/usr/bin/joplin"
   ],
